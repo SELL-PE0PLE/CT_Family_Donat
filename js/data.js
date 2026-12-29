@@ -65,7 +65,7 @@ const productsData = {
             desc: 'Пропуск Brawl Pass для Brawl Stars',
             price: '',
             filter: 'Passes',
-            img: 'https://i.ibb.co/Ng15RvPP/Picsart-26-09-17-20-28-16-938.png',
+            img: 'https://ibb.co',
             options: [
                 { label: 'Со входом', price: '780 ₽' }
             ]
@@ -75,7 +75,7 @@ const productsData = {
             desc: 'Пропуск Brawl Pass Plus для Brawl Stars',
             price: '',
             filter: 'Passes',
-            img: 'https://i.ibb.co/Ndk8RD9K/Picsart-26-09-17-20-31-03-326.png',
+            img: 'https://ibb.co',
             options: [
                 { label: 'Со входом', price: '1100 ₽' }
             ]
@@ -85,7 +85,7 @@ const productsData = {
             desc: 'Пропуск Pro Pass для Brawl Stars',
             price: '',
             filter: 'Passes',
-            img: 'https://i.ibb.co/v4BRJb13/Picsart-26-09-17-20-33-36-994.png',
+            img: 'https://ibb.co',
             options: [
                 { label: 'Со входом', price: '2075 ₽' }
             ]
