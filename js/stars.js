@@ -59,6 +59,12 @@ function onAmountInput() {
     validateStarsForm();
 }
 
+function getNearestStarsAmount(num) {
+    return STARS_ALLOWED.reduce((prev, curr) =>
+        Math.abs(curr - num) < Math.abs(prev - num) ? curr : prev
+    );
+}
+
 function onAmountBlur() {
     const input = document.getElementById('starsAmount');
     const hint = document.getElementById('starsHint');
@@ -72,9 +78,9 @@ function onAmountBlur() {
         return;
     }
 
-    num = Math.round(num / STARS_STEP) * STARS_STEP;
     if (num < STARS_MIN) num = STARS_MIN;
     if (num > STARS_MAX) num = STARS_MAX;
+    num = getNearestStarsAmount(num);
 
     input.value = num;
     hint.textContent = 'от 50 до 1500';
@@ -91,11 +97,11 @@ function validateStarsForm() {
     const btn = document.getElementById('starsPayBtn');
 
     const usernameOk = username.length >= 6 && /^@[a-zA-Z0-9_]{5,32}$/.test(username);
-    const amountOk = !isNaN(amount) && amount >= STARS_MIN && amount <= STARS_MAX && amount % STARS_STEP === 0;
+    const amountOk = !isNaN(amount) && Object.prototype.hasOwnProperty.call(STARS_PRICES, amount);
     const allOk = usernameOk && amountOk;
 
     if (amountRaw && !amountOk) {
-        hint.textContent = 'введите число от 50 до 1500, кратное 50';
+        hint.textContent = 'доступно: 50, 100, 150, 200, 250, 300, 350, 500, 750, 1000, 1500';
         hint.classList.add('error');
     } else {
         hint.textContent = 'от 50 до 1500';
@@ -104,7 +110,7 @@ function validateStarsForm() {
 
     btn.disabled = !allOk;
     if (allOk) {
-        const total = (amount * STARS_RATE).toFixed(2).replace('.', ',');
+        const total = STARS_PRICES[amount];
         btn.textContent = `Оплатить — ${total} ₽`;
     } else {
         btn.textContent = 'Оплатить';
@@ -114,15 +120,17 @@ function validateStarsForm() {
 function payStars() {
     const username = document.getElementById('starsUsername').value;
     const amount = parseInt(document.getElementById('starsAmount').value, 10);
-    const total = (amount * STARS_RATE).toFixed(2).replace('.', ',');
+    const total = STARS_PRICES[amount];
+
+    if (!total) return;
 
     tg.sendData(JSON.stringify({
         action: 'buy_stars',
         username: username,
         amount: amount,
-        total: total,
-        rate: STARS_RATE
+        total: total
     }));
 
     tg.openLink(SELLER_LINK);
-       }
+}
+
