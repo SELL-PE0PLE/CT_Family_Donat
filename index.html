@@ -5,8 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>CT FAMILY Shop</title>
 
-    <script src="https://telegram.org"></script>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <script>
+        document.write('<scr' + 'ipt src="https://' + 'telegram.org/js/telegram-web-app.js"></scr' + 'ipt>');
+        document.write('<link href="https://' + 'https://googleapis.com" rel="stylesheet">');
+    </script>
 
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/main.css">
@@ -31,38 +33,38 @@
             <div class="category-wrapper">
                 <div class="category-scroll">
 
-                    <div class="category-card" onclick="openCategory('Telegram', 'https://ibb.co')">
-                        <img class="category-icon" src="https://ibb.co" alt="Telegram">
+                    <div class="category-card" data-cat="Telegram" data-img="xQvRq6x/telegram-6896827-1280.png">
+                        <img class="category-icon" alt="Telegram">
                         <div class="category-name">Telegram</div>
                         <div class="category-count">35 товаров</div>
                     </div>
 
-                    <div class="category-card" onclick="openCategory('Brawl Stars', 'https://ibb.co')">
-                        <img class="category-icon" src="https://ibb.co" alt="Brawl Stars">
+                    <div class="category-card" data-cat="Brawl Stars" data-img="FqypsfFr/IMG-20260827-204903-770.jpg">
+                        <img class="category-icon" alt="Brawl Stars">
                         <div class="category-name">Brawl Stars</div>
                         <div class="category-count">3 товара</div>
                     </div>
 
-                    <div class="category-card" onclick="openCategory('Roblox', 'https://ibb.co')">
-                        <img class="category-icon" src="https://ibb.co" alt="Roblox">
+                    <div class="category-card" data-cat="Roblox" data-img="vCCGRqBs/IMG-20260827-205156-738.jpg">
+                        <img class="category-icon" alt="Roblox">
                         <div class="category-name">Roblox</div>
                         <div class="category-count">30 товаров</div>
                     </div>
 
-                    <div class="category-card" onclick="openCategory('Clash Royale', 'https://ibb.co')">
-                        <img class="category-icon" src="https://ibb.co" alt="Clash Royale">
+                    <div class="category-card" data-cat="Clash Royale" data-img="G4DbyWJj/IMG-20260827-205425-705.jpg">
+                        <img class="category-icon" alt="Clash Royale">
                         <div class="category-name">Clash Royale</div>
                         <div class="category-count">0 товаров</div>
                     </div>
 
-                    <div class="category-card" onclick="openCategory('Clash of Clans', 'https://ibb.co')">
-                        <img class="category-icon" src="https://ibb.co" alt="Clash of Clans">
+                    <div class="category-card" data-cat="Clash of Clans" data-img="svzv5TtD/IMG-20260827-205458-315.jpg">
+                        <img class="category-icon" alt="Clash of Clans">
                         <div class="category-name">Clash of Clans</div>
                         <div class="category-count">0 товаров</div>
                     </div>
 
-                    <div class="category-card" onclick="openCategory('Standoff 2', 'https://ibb.co')">
-                        <img class="category-icon" src="https://ibb.co" alt="Standoff 2">
+                    <div class="category-card" data-cat="Standoff 2" data-img="TxVCySY3/IMG-20260827-205336-497.jpg">
+                        <img class="category-icon" alt="Standoff 2">
                         <div class="category-name">Standoff 2</div>
                         <div class="category-count">4 товара</div>
                     </div>
@@ -83,7 +85,7 @@
 
             <div class="popular-section">
                 <div class="popular-title">
-                    <img class="popular-title-img" src="https://ibb.co" alt="Popular">
+                    <img class="popular-title-img" data-img="4gTtPQnD/Picsart-26-09-17-20-11-03-846.png" alt="Popular">
                     Популярное
                 </div>
                 <div class="popular-placeholder">
@@ -118,12 +120,11 @@
 
             </div>
 
-
             <div class="category-content-bubble">
 
                 <div class="stars-block" id="starsBlock">
                     <div class="stars-title">
-                        <img class="stars-title-img" src="https://ibb.co" alt="Star">
+                        <img class="stars-title-img" data-img="4g0pCZdS/Picsart-26-09-17-19-35-16-866.png" alt="Star">
                         Пополнить Stars
                     </div>
 
@@ -139,7 +140,7 @@
                             <div class="stars-field-label">Количество</div>
                             <div class="stars-field-input-wrap">
                                 <input class="stars-field-input" id="starsAmount" type="text" inputmode="numeric" placeholder="0" autocomplete="off" oninput="onAmountInput()" onblur="onAmountBlur()" onfocus="setActiveField('amount')">
-                                <img class="stars-field-img" src="https://ibb.co" alt="Star">
+                                <img class="stars-field-img" data-img="4g0pCZdS/Picsart-26-09-17-19-35-16-866.png" alt="Star">
                             </div>
                         </div>
                     </div>
@@ -147,7 +148,7 @@
                     <div class="stars-hint" id="starsHint">от 50 до 1500</div>
 
                     <div class="stars-rate">
-                        <img class="stars-rate-img" src="https://ibb.co" alt="Star">
+                        <img class="stars-rate-img" data-img="4g0pCZdS/Picsart-26-09-17-19-35-16-866.png" alt="Star">
                         <span>1</span>
                         <span>=</span>
                         <span class="stars-rate-pill">1,39 ₽</span>
@@ -155,10 +156,9 @@
 
                     <button class="stars-pay-btn" id="starsPayBtn" onclick="payStars()" disabled>Оплатить</button>
                 </div>
-
                 <div class="robux-block" id="robuxBlock">
                     <div class="robux-title">
-                        <img class="robux-title-img" src="https://ibb.co" alt="Robux">
+                        <img class="robux-title-img" data-img="N2cyWr44/Roblox-player-icon-black-svg.png" alt="Robux">
                         Пополнить Robux
                     </div>
 
@@ -174,7 +174,7 @@
                             <div class="robux-field-label">Количество</div>
                             <div class="robux-field-input-wrap">
                                 <input class="robux-field-input" id="robuxAmount" type="text" inputmode="numeric" placeholder="0" autocomplete="off" oninput="onRobuxAmountInput()" onblur="onRobuxAmountBlur()" onfocus="setActiveRobuxField('amount')">
-                                <img class="robux-field-img" src="https://ibb.co" alt="Robux">
+                                <img class="robux-field-img" data-img="N2cyWr44/Roblox-player-icon-black-svg.png" alt="Robux">
                             </div>
                         </div>
                     </div>
@@ -182,7 +182,7 @@
                     <div class="robux-hint" id="robuxHint">от 50 до 1500</div>
 
                     <div class="robux-rate">
-                        <img class="robux-rate-img" src="https://ibb.co" alt="Robux">
+                        <img class="robux-rate-img" data-img="N2cyWr44/Roblox-player-icon-black-svg.png" alt="Robux">
                         <span>1</span>
                         <span>=</span>
                         <span class="robux-rate-pill">1,25 ₽</span>
@@ -219,6 +219,21 @@
         </div>
 
     </div>
+
+    <script>
+        (function() {
+            const base = 'https://' + 'i.ibb.co/';
+            document.querySelectorAll('img[data-img]').forEach(img => {
+                img.src = base + img.getAttribute('data-img');
+            });
+            document.querySelectorAll('.category-card[data-cat]').forEach(card => {
+                const cat = card.getAttribute('data-cat');
+                const fullUrl = base + card.getAttribute('data-img');
+                card.querySelector('img').src = fullUrl;
+                card.onclick = () => openCategory(cat, fullUrl);
+            });
+        })();
+    </script>
 
     <script src="js/config.js"></script>
     <script src="js/data.js"></script>
