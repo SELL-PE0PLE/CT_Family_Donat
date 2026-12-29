@@ -92,8 +92,6 @@
             </div>
 
         </div>
-
-
         <!-- КАТЕГОРИЯ -->
         <div id="page-category">
 
@@ -187,3 +185,48 @@
                         <img class="robux-rate-img" src="https://ibb.co" alt="Robux">
                         <span>1</span>
                         <span>=</span>
+                        <span class="robux-rate-pill">1,25 ₽</span>
+                    </div>
+
+                    <button class="robux-pay-btn" id="robuxPayBtn" onclick="payRobux()" disabled>Оплатить</button>
+                </div>
+
+                <div class="category-products" id="categoryProducts">
+                    <div class="empty-products">Товаров пока нет</div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- МОДАЛКА -->
+        <div class="modal-overlay" id="modalOverlay">
+            <div class="modal">
+                <img class="modal-img" id="modalImg" src="" alt="">
+                <div class="modal-title" id="modalTitle"></div>
+                <div class="modal-desc" id="modalDesc"></div>
+
+                <div id="modalOptionsWrap" style="display:none;">
+                    <div class="modal-options-label">Способ получения</div>
+                    <div class="modal-options" id="modalOptions"></div>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="modal-buy-btn" id="modalBuyBtn" onclick="buyFromModal()" disabled>Купить</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/stars.js"></script>
+    <script src="js/robux.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
