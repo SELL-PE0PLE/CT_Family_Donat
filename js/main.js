@@ -70,7 +70,7 @@ function setFilter(filter) {
 }
 
 function openMore() {
-    tg.openLink('https://t.me/CT_FAMILY_DONAT/20');
+    tg.openLink('https://' + 't.me/CT_FAMILY_DONAT/20');
 }
 
 document.addEventListener('contextmenu', function(e) {
