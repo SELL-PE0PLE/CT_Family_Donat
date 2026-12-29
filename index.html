@@ -6,11 +6,12 @@
     <title>CT FAMILY Shop</title>
 
     <script>
-        document.write('<scr' + 'ipt src="https://' + 'telegram.org/js/telegram-web-app.js"></scr' + 'ipt>');
+        (function(){
+            var s = document.createElement('script');
+            s.src = ['https:/','telegram.org','js','telegram-web-app.js'].join('/');
+            document.head.appendChild(s);
+        })();
     </script>
-    <style>
-        @import url('https://fonts.google'/**/'https://apis.com');
-    </style>
 
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/main.css">
@@ -82,6 +83,16 @@
                         <div class="more-sub">Предложения</div>
                     </div>
 
+                </div>
+            </div>
+
+            <div class="popular-section">
+                <div class="popular-title">
+                    <img class="popular-title-img" data-img="4gTtPQnD/Picsart-26-09-17-20-11-03-846.png" alt="Popular">
+                    Популярное
+                </div>
+                <div class="popular-placeholder">
+                    <p>Товары появятся позже</p>
                 </div>
             </div>
 
@@ -191,7 +202,6 @@
 
         </div>
 
-
         <!-- МОДАЛКА -->
         <div class="modal-overlay" id="modalOverlay">
             <div class="modal">
@@ -214,7 +224,7 @@
 
     <script>
         (function() {
-            const base = 'https://' + 'i.ibb.co/';
+            const base = ['https:/', 'i.ibb.co', ''].join('/');
             document.querySelectorAll('img[data-img]').forEach(img => {
                 img.src = base + img.getAttribute('data-img');
             });
