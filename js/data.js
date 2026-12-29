@@ -2,7 +2,7 @@
    DATA
    ============================================================ */
 
-const IMG = 'https://' + 'i.ibb.co/';
+const IMG = ['https:/', 'i.ibb.co', ''].join('/');
 
 const productsData = {
     'Telegram': [
@@ -90,6 +90,66 @@ const productsData = {
             img: IMG + 'v4BRJb13/Picsart-26-09-17-20-33-36-994.png',
             options: [
                 { label: 'Со входом', price: '2075 ₽' }
+            ]
+        },
+        {
+            name: '30 Gems',
+            desc: 'Игровая валюта Brawl Stars — 30 гемов',
+            price: '',
+            filter: 'Gems',
+            img: IMG + 'FqypsfFr/IMG-20260827-204903-770.jpg',
+            options: [
+                { label: 'Со входом', price: '200 ₽' }
+            ]
+        },
+        {
+            name: '80 Gems',
+            desc: 'Игровая валюта Brawl Stars — 80 гемов',
+            price: '',
+            filter: 'Gems',
+            img: IMG + 'FqypsfFr/IMG-20260827-204903-770.jpg',
+            options: [
+                { label: 'Со входом', price: '450 ₽' }
+            ]
+        },
+        {
+            name: '170 Gems',
+            desc: 'Игровая валюта Brawl Stars — 170 гемов',
+            price: '',
+            filter: 'Gems',
+            img: IMG + 'FqypsfFr/IMG-20260827-204903-770.jpg',
+            options: [
+                { label: 'Со входом', price: '870 ₽' }
+            ]
+        },
+        {
+            name: '360 Gems',
+            desc: 'Игровая валюта Brawl Stars — 360 гемов',
+            price: '',
+            filter: 'Gems',
+            img: IMG + 'FqypsfFr/IMG-20260827-204903-770.jpg',
+            options: [
+                { label: 'Со входом', price: '1700 ₽' }
+            ]
+        },
+        {
+            name: '950 Gems',
+            desc: 'Игровая валюта Brawl Stars — 950 гемов',
+            price: '',
+            filter: 'Gems',
+            img: IMG + 'FqypsfFr/IMG-20260827-204903-770.jpg',
+            options: [
+                { label: 'Со входом', price: '4300 ₽' }
+            ]
+        },
+        {
+            name: '2000 Gems',
+            desc: 'Игровая валюта Brawl Stars — 2000 гемов',
+            price: '',
+            filter: 'Gems',
+            img: IMG + 'FqypsfFr/IMG-20260827-204903-770.jpg',
+            options: [
+                { label: 'Со входом', price: '8400 ₽' }
             ]
         }
     ],
